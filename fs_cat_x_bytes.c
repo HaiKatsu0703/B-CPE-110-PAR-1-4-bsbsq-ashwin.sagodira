@@ -17,7 +17,7 @@ void fs_cat_x_bytes(char const *filepath, int x)
     int size;
     char buff[x];
     ssize_t value = read(fd, buff, x);
-    
+
     if (value == -1)
         my_putstr("read failed\n");
     if (value == 0)
@@ -29,13 +29,15 @@ void fs_cat_x_bytes(char const *filepath, int x)
 
     write(1, buff, x);
     close(fd);
-    
 }
+
 /*
+
 int main(int ac, char **av)
 {
     fs_cat_x_bytes(av[1], my_getnbr(av[2]));
 }
+
 */
 
 

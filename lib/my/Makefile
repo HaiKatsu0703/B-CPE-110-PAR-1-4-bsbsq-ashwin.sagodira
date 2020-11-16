@@ -1,8 +1,8 @@
-#
+##
 ## EPITECH PROJECT, 2020
 ## Makefile
 ## File description:
-## task01
+## Makefile
 ##
 
 SRC	=	my_putstr.c	\
@@ -37,7 +37,7 @@ SRC	=	my_putstr.c	\
 		my_find_prime_sup.c	\
 		my_compute_square_root.c	\
 		my_strdup.c	\
-		my_compute_power_rec.c	
+		my_compute_power_rec.c
 
 OBJ	=	$(SRC:.c=.o)
 

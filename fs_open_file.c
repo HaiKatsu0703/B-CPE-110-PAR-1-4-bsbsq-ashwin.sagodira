@@ -20,9 +20,11 @@ int fs_open_file(char const *filepath)
 }
 
 /*
+
 int main(int ac, char **av)
 {
     fs_open_file("file.txt");
     return 0;
 }
+
 */

@@ -2,7 +2,7 @@
 ** EPITECH PROJECT, 2020
 ** my_isneg
 ** File description:
-** task04
+** my_isneg
 */
 
 #include <stdio.h>
@@ -10,13 +10,12 @@
 
 void my_putchar_five(char c)
 {
-	write(1, &c, 1);
+    write(1, &c, 1);
 }
-
 
 int my_isneg(int n)
 {
-    if ( n >= 0)
+    if (n >= 0)
     {
         putchar('P');
     }
@@ -24,5 +23,5 @@ int my_isneg(int n)
     {
         putchar('N');
     }
-    return(0);
+    return 0;
 }

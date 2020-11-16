@@ -11,14 +11,13 @@
 #include <fcntl.h>
 #include <unistd.h>
 
-
 void fs_cat_500_bytes(char const *filepath)
 {
     int fd = open(filepath, O_RDONLY);
     int size;
     char buff[500];
     ssize_t value = read(fd, buff, 500);
-    
+
     if (value == -1)
         my_putstr("read failed\n");
     if (value == 0)
@@ -30,11 +29,13 @@ void fs_cat_500_bytes(char const *filepath)
 
     write(1, buff, 500);
     close(fd);
-    
 }
+
 /*
+
 int main(int ac, char **av)
 {
     fs_cat_500_bytes(av[1]);
 }
+
 */
