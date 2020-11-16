@@ -28,8 +28,10 @@ int fs_get_number_from_first_line(char  const *filepath)
 			line = 1;
         else if (a <= '9' && a >= '0')
             my_putchar(a);
-        else
-            return (value == -1);		
+        else {
+			value = -1;
+            return (value);
+		}		
     }    
 
 }
