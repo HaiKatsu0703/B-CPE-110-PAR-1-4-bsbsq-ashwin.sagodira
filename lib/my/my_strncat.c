@@ -38,7 +38,7 @@ char *my_strncat(char *dest , char const *src , int nb)
     return dest;
 }
 
-
+/*
 int main()
 {
     char dest [] = "Hello";
@@ -48,3 +48,4 @@ int main()
     return 0;
 }
 
+*/

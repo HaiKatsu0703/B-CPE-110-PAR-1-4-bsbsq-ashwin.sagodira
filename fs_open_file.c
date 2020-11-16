@@ -19,7 +19,6 @@ int fs_open_file(char const *filepath)
     return fd;
 }
 
-
 /*
 int main(int ac, char **av)
 {

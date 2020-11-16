@@ -5,14 +5,18 @@
 ## task01
 ##
 
-SRC	=	fs_open_file.c
+SRC	=	fs_open_file.c	\
+		fs_understand_return_of_read.c	\
+		fs_print_first_line.c	\
+		fs_cat_500_bytes.c	\
+		fs_cat_x_bytes.c	\
 
 OBJ	=	$(SRC)
 
 NAME = open_file
 
 all:	makelib
-	gcc -o $(NAME) $(OBJ) -L./lib -lmy -I./include
+	gcc -o $(NAME) $(SRC) -I include/ -L lib/my/ -lmy
 
 makelib:
 	make -C lib/my
